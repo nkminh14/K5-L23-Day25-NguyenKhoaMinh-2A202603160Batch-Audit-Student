@@ -43,4 +43,5 @@ Cách rút box:
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
-- Chưa có thay đổi tại thời điểm khóa kế hoạch ban đầu.
+- thay đổi 16:05: dùng 1 lượt dự phòng ở Vòng 2 cho `lo3` (`3 -> 4` lượt mở) và `lo4` (`3 -> 4` lượt mở) vì cần mở thêm 1 hộp lớp đối chứng (`Car` ở `lo3`, `Cyclist` ở `lo4`) để xác nhận lỗi chỉ khu trú trên một class trước khi chạy `fix_lot.py --class`.
+- thay đổi 16:32: dùng 1 lượt dự phòng ở Vòng 3 cho `lo1` (`2 -> 3` lượt mở) và `lo6` (`2 -> 3` lượt mở) vì hai lô này áp dụng phép dịch toàn lô trên mọi class (`dx, dy` ở `lo1`; `dz` ở `lo6`) nên cần xác minh đủ đa lớp sau sửa; giữ lại 2 lượt dự phòng của `lo2` và `lo5` không dùng tới (tổng thực mở `38/40` lượt).

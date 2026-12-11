@@ -1,0 +1,45 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s04f15,p1,Car,1,P1,N,E7,chinh,lot,N,"Cờ script L-XY (capture_gain Car +46.5%, Cyclist +64.3%); đề xuất mở Vòng 2"
+lo1,s04f15,p1,Car,2,P2,Y,E7,chinh,lot,Y,"pp_id=64: tâm hộp lệch ~(+0.35,-0.35)m so với cụm điểm (894->2770 điểm sau dịch)"
+lo1,s04f15,p22,Car,2,P2,Y,E7,chinh,lot,Y,"pp_id=72: tâm hộp lệch ~(+0.35,-0.35)m so với cụm điểm (200->925 điểm sau dịch)"
+lo1,s03f49,p7,Cyclist,2,P2,Y,E7,chinh,lot,Y,"pp_id=823: tâm hộp lệch ~(+0.35,-0.35)m so với cụm điểm (158->449 điểm sau dịch)"
+lo1,s01f29,p13,Cyclist,2,P2,Y,E7,chinh,lot,Y,"pp_id=46: tâm hộp lệch ~(+0.35,-0.35)m so với cụm điểm (203->438 điểm sau dịch)"
+lo1,s05f39,p29,Car,3,P3,Y,OK,,lot,Y,"Xác minh sau dịch (-0.35,+0.35)m: hộp ôm trọn cụm LiDAR (853 điểm, tăng từ 139)"
+lo1,s01f59,p32,Cyclist,3,P3,Y,OK,,lot,Y,"Xác minh sau dịch (-0.35,+0.35)m: hộp ôm trọn cụm LiDAR (358 điểm, tăng từ 138)"
+lo1,s05f39,p38,Pedestrian,3,P3,Y,OK,,lot,Y,"Xác minh sau dịch (-0.35,+0.35)m: hộp ôm trọn cụm LiDAR (189 điểm, tăng từ 40)"
+lo2,s01f05,p1,Car,1,P1,N,OK,,,N,"Script báo L-NONE, 5 class không có pp_score; rút mẫu phân tầng kiểm tra âm tính giả"
+lo2,s01f05,p2,Car,2,P2,Y,OK,,box,N,"Hộp khớp sát cụm 162 điểm LiDAR, đáy cách đất +0.02m, đúng hướng trên camera"
+lo2,s04f12,p17,Truck,2,P2,Y,OK,,box,N,"Hộp khớp sát cụm 1596 điểm LiDAR, đáy cách đất +0.12m, đúng hướng trên camera"
+lo2,s01f44,p2,Cyclist,2,P2,Y,OK,,box,N,"Hộp khớp sát cụm 37 điểm LiDAR, đáy cách đất -0.08m, đúng hướng trên camera"
+lo2,s04f12,p15,Bus,2,P2,Y,OK,,box,N,"Hộp khớp sát cụm 339 điểm LiDAR, đáy cách đất +0.12m, đúng hướng trên camera"
+lo2,s01f05,p9,Car,3,P3,Y,OK,,box,N,"Đối chiếu chéo Vòng 3: 158 điểm, đáy lệch đất +0.10m, xác nhận lô sạch L-NONE"
+lo2,s01f05,p17,Pedestrian,3,P3,Y,OK,,box,N,"Đối chiếu chéo Vòng 3: 17 điểm, đáy lệch đất -0.00m, xác nhận lô sạch L-NONE"
+lo3,s01f33,p3,Cyclist,1,P2,N,E1,nang,lot,N,Cờ script L-YAW: 41.2% Cyclist ngược hướng Car trong 8m (61.9% cùng hành lang 15m); cần mở camera
+lo3,s01f33,p3,Cyclist,2,P3,Y,E1,nang,lot,Y,pp_id=439: xem camera thấy mũi xe máy/xe đạp quay ngược 180° (yaw 164.4°->344.4°)
+lo3,s03f45,p3,Cyclist,2,P3,Y,E1,nang,lot,Y,pp_id=957: xem camera thấy mũi xe máy/xe đạp quay ngược 180° (yaw 182.8°->2.8°)
+lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lot,Y,pp_id=483: xem camera thấy mũi xe máy/xe đạp quay ngược 180° (yaw 184.4°->4.4°)
+lo3,s01f33,p8,Car,2,P3,Y,OK,,box,N,"pp_id=342: kiểm tra đối chứng Car trên camera thấy đầu xe đúng hướng, chỉ sửa class Cyclist"
+lo3,s01f33,p23,Cyclist,3,P1,Y,OK,,lot,Y,Xác minh sau xoay +pi rad: hướng hộp yaw=111.6° trùng chiều người lái trên camera
+lo3,s03f45,p29,Cyclist,3,P1,Y,OK,,lot,Y,Xác minh sau xoay +pi rad: hướng hộp yaw=6.6° trùng chiều người lái trên camera
+lo4,s04f07,p6,Car,1,P2,N,E3,chinh,lot,N,"Cờ script L-SIZE: Car med [3.54,1.49,1.27]m, 0% đạt Bảng 4.3 (co đều 0.85x giữ đáy)"
+lo4,s04f07,p6,Car,2,P3,Y,E3,chinh,lot,Y,pp_id=156: hộp 4.06x1.58x1.29m cắt hụt mũi/nóc xe (2424->4423 điểm sau nhân 1.1765)
+lo4,s04f27,p7,Car,2,P3,Y,E3,chinh,lot,Y,pp_id=405: hộp 3.92x1.57x1.23m cắt hụt mũi/nóc xe (1086->2490 điểm sau nhân 1.1765)
+lo4,s05f09,p5,Car,2,P3,Y,E3,chinh,lot,Y,pp_id=419: hộp 4.00x1.52x1.24m cắt hụt mũi/nóc xe (1160->2442 điểm sau nhân 1.1765)
+lo4,s02f06,p29,Cyclist,2,P3,Y,OK,,box,N,"pp_id=782: đối chứng Cyclist 1.76x0.70x1.70m ôm khít, không bị co"
+lo4,s04f07,p20,Car,3,P1,Y,OK,,lot,Y,"Xác minh sau scale 1.1765 --keep-base: 4.54x1.83x1.61m, ôm đủ 1290 điểm thân xe"
+lo4,s05f09,p9,Car,3,P1,Y,OK,,lot,Y,"Xác minh sau scale 1.1765 --keep-base: 4.31x1.76x1.53m, ôm đủ 1123 điểm thân xe"
+lo5,s01f18,p1,Car,1,P3,N,OK,,,N,Script báo L-NONE (69% Car và 94% Cyclist đạt Bảng 4.3); kiểm tra Pedestrian vỉa hè và cờ E6 lẻ
+lo5,s02f33,p9,Car,2,P1,Y,E6,chinh,box,N,"pp_id=810: hộp ma 0 điểm LiDAR ở (-26.1,7.3)m, camera trống -> lỗi lẻ model (ghi ticket)"
+lo5,s01f18,p12,Pedestrian,2,P1,Y,OK,,box,N,"pp_id=856: người đi bộ trên vỉa hè cao (23 điểm), đáy hộp sát chân (bác bỏ nghi ngờ L-Z)"
+lo5,s01f18,p1,Car,2,P1,Y,OK,,box,N,"pp_id=316: hộp Car ôm sát 856 điểm, đúng hướng và độ cao mặt đường"
+lo5,s01f18,p3,Cyclist,2,P1,Y,OK,,box,N,"pp_id=886: Cyclist 154 điểm, đáy khớp mặt đường và đúng hướng trên camera"
+lo5,s01f18,p4,Car,3,P2,Y,OK,,box,N,"pp_id=578: xác minh chéo Vòng 3 đạt chuẩn (970 điểm), giữ nguyên lô L-NONE"
+lo5,s01f18,p13,Cyclist,3,P2,Y,OK,,box,N,"pp_id=270: xác minh chéo Vòng 3 đạt chuẩn (323 điểm), giữ nguyên lô L-NONE"
+lo6,s02f34,p4,Cyclist,1,P3,N,E2,chinh,lot,N,"Cờ script L-Z: 70.3% hộp bị E2, đáy cao hơn đất +0.52m (Car) và +0.55m (Cyclist)"
+lo6,s01f56,p16,Car,2,P1,Y,E2,chinh,lot,Y,pp_id=572: side-view thấy đáy hộp bay lơ lửng +0.48m trên mặt đường (hạ dz=-0.4m còn +0.08m)
+lo6,s01f56,p11,Car,2,P1,Y,E2,chinh,lot,Y,pp_id=573: side-view thấy đáy hộp bay lơ lửng +0.48m trên mặt đường (hạ dz=-0.4m còn +0.08m)
+lo6,s02f34,p4,Cyclist,2,P1,Y,E2,chinh,lot,Y,pp_id=240: side-view thấy đáy hộp bay lơ lửng +0.48m trên mặt đường (hạ dz=-0.4m còn +0.08m)
+lo6,s02f34,p11,Car,2,P1,Y,E2,chinh,lot,Y,pp_id=929: side-view thấy đáy hộp bay lơ lửng +0.49m trên mặt đường (hạ dz=-0.4m còn +0.09m)
+lo6,s04f47,p5,Car,3,P2,Y,OK,,lot,Y,"Xác minh sau hạ dz=-0.4m: đáy hộp chạm sát mặt đường (lệch +0.09m, 1506->1748 điểm)"
+lo6,s03f57,p22,Cyclist,3,P2,Y,OK,,lot,Y,"Xác minh sau hạ dz=-0.4m: đáy hộp chạm sát mặt đường (lệch +0.13m, 75->81 điểm)"
+lo6,s01f56,p3,Car,3,P2,Y,OK,,lot,Y,"Xác minh sau hạ dz=-0.4m: đáy hộp chạm sát mặt đường (lệch +0.05m, 779->847 điểm)"

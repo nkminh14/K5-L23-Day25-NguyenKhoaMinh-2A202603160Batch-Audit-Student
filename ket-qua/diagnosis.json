@@ -1,0 +1,85 @@
+{
+  "group": "T052",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "ALL",
+      "fix": {
+        "dx": -0.35,
+        "dy": 0.35
+      },
+      "evidence": "Trước sửa toàn lô lệch (+0.35, -0.35) m khỏi cụm điểm LiDAR (capture_gain Car +46.5%, Cyclist +64.3%, rate_e7=0.251; soi 4 hộp Vòng 2 đều hụt sườn cùng chiều). Sau dịch (-0.35, +0.35) m: capture_gain về 0.0%, rate_e7 còn 0.032, xác minh 3 hộp Vòng 3 và 9 hộp QC đạt chuẩn.",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 7,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Không chỉ số nào vượt ngưỡng (base-ground Car +0.079 m, Truck -0.080 m; 100% Truck & Pedestrian đạt Bảng 4.3; capture_gain Car 0.0%; Cyclist opp Car 8m 0/3). Soi 6 hộp T4 và 8 hộp QC: 0 lỗi chính/nặng.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "class": "Cyclist",
+        "dyaw": 3.1416
+      },
+      "evidence": "Trước sửa Cyclist (n=38) có opp_car_8m=0.412 (7/17) và opp_corridor_15m=0.619 (13/21); soi camera 3 hộp Cyclist đều quay ngược 180°, hộp Car đối chứng đúng hướng. Sau xoay Cyclist +3.1416 rad: opp_8m giảm còn 0.235, corridor_15m còn 0.381, 2 hộp Vòng 3 và 10 hộp QC đạt 0 lỗi chính/nặng.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "class": "Car",
+        "scale_l": 1.1765,
+        "scale_w": 1.1765,
+        "scale_h": 1.1765,
+        "keep_base": true
+      },
+      "evidence": "Trước sửa Car (n=135) có trung vị [3.540, 1.486, 1.274] m (co 0.85x giữ đáy -1.699 m), 0.0% đạt Bảng 4.3, e3_rate=0.356; Cyclist bình thường (96.7% đạt chuẩn). Sau nhân 1.1765 --keep-base: Car đạt [4.165, 1.749, 1.499] m (64.4% trong Bảng 4.3, e3_rate=0.007), QC 8 hộp đạt Release.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Lô chuẩn của PointPillars: 69.1% Car và 93.9% Cyclist trong Bảng 4.3, base-ground Cyclist +0.026 m, capture_gain 0.0%, opp_car_8m=0.130. Mở 6 hộp T4 thấy chỉ có hộp ma E6 lẻ (s02f33:p9, ghi TK-5); QC 11 hộp có 0 lỗi chính/nặng.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "ALL",
+      "fix": {
+        "dz": -0.4
+      },
+      "evidence": "Trước sửa toàn lô (n=192) bay cao +0.40 m trên mặt đường (base-ground Car +0.518 m, Cyclist +0.555 m, col_p5 Car +0.386 m, rate_e2=0.703; soi side-view 4 hộp đều lơ lửng). Sau hạ dz=-0.4 m: base-ground Car còn +0.118 m, Cyclist +0.155 m, xác minh 3 hộp Vòng 3 và 14 hộp QC đạt 0 lỗi chính/nặng.",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 7,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
